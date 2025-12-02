@@ -1,0 +1,29 @@
+import java.util.*;
+class task2{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        Random rand=new Random();
+        int generateRand=rand.nextInt(10)+1;
+        // System.out.print("Enter your random number:");
+        // int choice=sc.nextInt();
+        int i=0;
+        while(i<=5){
+            System.out.print("Enter your random number:");
+        int choice=sc.nextInt();
+         if(choice<generateRand){
+            System.out.println("Your guess is too low ");
+         }
+         else if(choice>generateRand){
+            System.out.println("Your guess is too high");
+         }
+         else{
+            System.out.println("yeshh!! your choice is correct"+generateRand);
+            break;
+         }
+        i++;
+    }
+    if(i==6){
+    System.out.print("Your chances are over!!! ");
+    }
+    }
+}
